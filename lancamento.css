@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    align-content: space-between;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    align-content: space-between;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.ancoras_header{
+    color: #1351d8;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#ford_video{
+    display: flex;
+}
+
+footer{
+    background-color: #1b357e;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+#p_footer{
+    margin: 24px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
