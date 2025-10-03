@@ -45,6 +45,10 @@ header nav{
     align-items: center;
     justify-content: space-evenly;
     font-family: Arial, Helvetica, sans-serif;
+    margin-top: 80px;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
 }
 
 .caixa_indiv_carro{
@@ -59,6 +63,14 @@ header nav{
     display: flex;
     justify-content: center;
     margin: 50px;
+}
+
+button{
+    width: 200px;
+    height: 40px;
+    color: white;
+    background-color:#1351d8;
+    border-color: #1b357e;
 }
 
 footer{
